@@ -22,7 +22,7 @@
     "subtitle": "Print-ready 3D models, CNC relief and mold design, product visuals and 3D animation for makers, gift brands and manufacturers.",
     "primaryButton": "See the Work",
     "secondaryButton": "Get a Quote",
-    "model": "models/ancient-coin-relief.glb",
+    "model": "",
     "modelUnit": "m",
     "stats": [
       {
@@ -37,7 +37,12 @@
         "value": "100%",
         "label": "Print-ready files"
       }
-    ]
+    ],
+    "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
   },
   "categories": [
     {
@@ -458,9 +463,9 @@
     }
   ],
   "emailjs": {
-    "publicKey": "",
-    "serviceId": "",
-    "templateId": ""
+    "publicKey": "SALfIm-uH7nef8crE",
+    "serviceId": "service_njh20cn",
+    "templateId": "template_cpvmv4f"
   },
   "viewer": {
     "title": "3D Viewer",
